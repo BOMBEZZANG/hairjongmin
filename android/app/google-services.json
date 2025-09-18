@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690414730729",
+    "project_id": "hairjongmin-f76a4",
+    "storage_bucket": "hairjongmin-f76a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690414730729:android:fd75eca18c7e8f14ba5f78",
+        "android_client_info": {
+          "package_name": "com.example.hairjongmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFWWEZbt_vBwbhh95XCBoXefev6_oewEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
